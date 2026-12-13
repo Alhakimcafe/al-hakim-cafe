@@ -53,6 +53,17 @@
       "status": "not_staged_upload_failed_413",
       "staged_utc": "2026-12-13T11:11:21.681758+00:00",
       "note": "Upload exceeded 4.7MB request limit; no public link exists. Technical QC passed."
+    },
+    {
+      "path": "marketing/videos/al-hakim-real-madrid-1213-reel-web.mp4",
+      "sha256": "48624ed9adef173e7cab8d38210a1c30f99f5109d4671290b705baa410fb10e5",
+      "url": "https://raw.githubusercontent.com/Alhakimcafe/al-hakim-cafe/main/marketing/videos/al-hakim-real-madrid-1213-reel-web.mp4",
+      "source": "Muse web version via Drive 1W2EcFRVnA-HldGeZtSGjwN9BRs0nlS73",
+      "specs": "1080x1920 15s H.264/AAC 30fps faststart 2747101 bytes",
+      "url_verified": true,
+      "instagram_container_test": "FINISHED (unpublished test container; do not publish)",
+      "status": "ready_not_published",
+      "staged_utc": "2026-12-13T11:41:45.283726+00:00"
     }
   ],
   "claims": [
@@ -65,7 +76,7 @@
         "telegram"
       ],
       "scheduled": "2026-12-13 18:00 Syria",
-      "video": "marketing/videos/al-hakim-real-madrid-1213-reel.mp4",
+      "video": "marketing/videos/al-hakim-real-madrid-1213-reel-web.mp4",
       "status": "claimed_waiting_1800_syria",
       "claimed_utc": "2026-12-13T11:11:21.681758+00:00",
       "note": "Claude must not publish this item; publisher must check feed then update status to published with ids"
