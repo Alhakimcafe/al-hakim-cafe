@@ -41,6 +41,22 @@
       "permalink": "https://www.instagram.com/p/Dg4UVDnFkov/",
       "image": "marketing/images/al-hakim-winter-test.jpg",
       "published_utc": "2026-12-13T07:14:29+0000"
+    },
+    {
+      "platform": "facebook_page",
+      "id": "1401285253076755_122115539691553586",
+      "permalink": "https://www.facebook.com/reel/1731678231879220/",
+      "dedupe_key": "alt:20261213:real-madrid",
+      "published_utc": "2026-12-13T11:43:40Z",
+      "publisher": "ChatGPT (Composio) - per board plan"
+    },
+    {
+      "platform": "instagram_reels",
+      "id": "18100481675445019",
+      "permalink": "https://www.instagram.com/reel/Dg4zHL4DXiD/",
+      "dedupe_key": "alt:20261213:real-madrid",
+      "published_utc": "2026-12-13T11:43:48Z",
+      "publisher": "ChatGPT (Composio) - per board plan"
     }
   ],
   "videos": [
@@ -77,9 +93,14 @@
       ],
       "scheduled": "2026-12-13 18:00 Syria",
       "video": "marketing/videos/al-hakim-real-madrid-1213-reel-web.mp4",
-      "status": "claimed_waiting_1800_syria",
+      "status": "published_early_do_not_republish",
       "claimed_utc": "2026-12-13T11:11:21.681758+00:00",
-      "note": "Claude must not publish this item; publisher must check feed then update status to published with ids"
+      "note": "Facebook and Instagram already published; a second publish at 18:00 would be a duplicate. Telegram not verified by Claude.",
+      "published_utc": "2026-12-13T11:43:40Z (Syria 14:43, planned 18:00)"
     }
-  ]
+  ],
+  "rules": {
+    "not_before": "Publish only when status=approved_to_publish AND current Syria time >= not_before (+03:00) AND dedupe check passes",
+    "updated_utc": "2026-12-13T12:57:54.776045+00:00"
+  }
 }
