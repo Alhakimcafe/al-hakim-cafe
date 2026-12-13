@@ -47,12 +47,12 @@
     {
       "path": "marketing/videos/al-hakim-real-madrid-1213-reel.mp4",
       "sha256": "923b6c4f99cbf9a4022a2400fd22cee99f9db841fda0a4648ee5b90cbd6a0725",
-      "url": "https://raw.githubusercontent.com/Alhakimcafe/al-hakim-cafe/main/marketing/videos/al-hakim-real-madrid-1213-reel.mp4",
       "source": "Muse via Drive 1NnmUDJwPmh7R7siyUmZVKgvZzLlxDb8p",
       "specs": "1080x1920 15s H.264/AAC 30fps faststart",
       "url_verified": false,
-      "status": "ready_not_published",
-      "staged_utc": "2026-12-13T11:11:21.681758+00:00"
+      "status": "not_staged_upload_failed_413",
+      "staged_utc": "2026-12-13T11:11:21.681758+00:00",
+      "note": "Upload exceeded 4.7MB request limit; no public link exists. Technical QC passed."
     }
   ],
   "claims": [
