@@ -8,7 +8,32 @@
       "url": "https://raw.githubusercontent.com/Alhakimcafe/al-hakim-cafe/main/marketing/images/test-instagram-1080.jpg",
       "status": "test",
       "created_utc": "2026-12-13T07:07:48.987949Z"
+    },
+    {
+      "path": "marketing/images/al-hakim-winter-test.jpg",
+      "sha256": "9faa10d47e893b2f439428af24d6b50cecd52c34d57005fd093ab356d0167eff",
+      "source": "ChatGPT via Drive Marketing Inbox",
+      "source_file_id": "1OnxfFGUb2_25d5fGTtB9lyYaq_5JjLjs",
+      "source_sha256": "5c59a3b846da484c101c115408eea13025b50b931a1990183b37f786322b203d",
+      "url": "https://raw.githubusercontent.com/Alhakimcafe/al-hakim-cafe/main/marketing/images/al-hakim-winter-test.jpg",
+      "size": "1254x1254",
+      "url_verified": true,
+      "status": "ready_not_published",
+      "created_utc": "2026-12-13T07:13:05.484693+00:00"
     }
   ],
-  "posts": []
+  "posts": [
+    {
+      "platform": "facebook_page",
+      "id": "1401285253076755_122115463683553586",
+      "content": "winter text post (no image)",
+      "published_utc": "2026-12-13T06:56:00Z"
+    },
+    {
+      "platform": "telegram_channel",
+      "id": "45",
+      "content": "winter text post (no image)",
+      "published_utc": "2026-12-13T06:56:00Z"
+    }
+  ]
 }
