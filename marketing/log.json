@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "note": "Marketing log. No API keys or customer data.",
+  "images": [
+    {
+      "path": "marketing/images/test-instagram-1080.jpg",
+      "sha256": "c603e73fbf048e91abb128a2c8a2266a12330a7189c3d5cf05e1e6ed882574e4",
+      "url": "https://raw.githubusercontent.com/Alhakimcafe/al-hakim-cafe/main/marketing/images/test-instagram-1080.jpg",
+      "status": "test",
+      "created_utc": "2026-12-13T07:07:48.987949Z"
+    }
+  ],
+  "posts": []
+}
